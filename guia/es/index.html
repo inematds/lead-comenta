@@ -111,7 +111,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -152,7 +152,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>lead-comenta crea la página de la «guía gratis» que prometes cuando dices en la publicación «comenta PALABRA y te la mando». Sirve para quienes publican Reels o carruseles con esta invitación y necesitan tener el material listo antes de publicar. Indicas la palabra, el tema y una fuente (una página de internet o un archivo de texto tuyo); la herramienta escribe una guía corta de 4 a 7 pasos solo con la información de la fuente, publica la página en GitHub Pages (el servicio gratis de GitHub que mantiene páginas en línea) y prepara las respuestas. No envía mensajes por su cuenta: hoy pegas la respuesta a mano en el mensaje directo. Para usarla, necesitas Python 3, Claude Code y una cuenta de GitHub. Hoy la página y las respuestas salen en portugués.</p>
 </div></section><section id="video" data-gv-secao hidden><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>Mira el proyecto en video</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -189,6 +189,53 @@
     <h3>¿Y el mensaje automático por mensaje directo?</h3>
     <p>Todavía no existe. lead-comenta no envía mensajes a nadie: tú (o alguien de tu equipo) abre el mensaje directo de quien comentó y pega el texto listo. Las opciones para automatizar el envío están descritas en el <a href="https://github.com/inematds/lead-comenta/blob/main/DECISAO-DM.md" target="_blank" rel="noopener">DECISAO-DM.md</a> (en portugués) y todavía no se eligieron.</p>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía y el kit son gratuitos. Necesitas tener un plan de pago de Claude (Pro o superior): consulta el precio en el sitio oficial. El kit no usa clave de API y no cobra por guía; cada una gasta un poco del límite de tu plan. La página se mantiene en línea con GitHub Pages, gratis.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Claude Code escribe la guía de 4 a 7 pasos a partir de tu fuente. Es una solicitud por guía y gasta el límite de tu plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>Python lee la fuente, arma la página, prepara las respuestas y guarda la lista de palabras. No gasta IA.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Ninguna API de IA de pago por uso. GitHub Pages publica la página, gratis. El envío automático por mensaje directo no está activado.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Elegir la palabra, el tema y la fuente</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Leer la página o el archivo de texto de la fuente</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Escribir la guía solo con lo que está en la fuente</td><td data-l="Quién lo hace">🧠 Claude Code</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el código no elige modelo; se usa el predeterminado de tu Claude Code</td></tr>
+<tr><td data-l="Etapa">Armar la página y los textos de respuesta</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Revisar la guía y enviar la página a GitHub</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">gratis</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Pegar la respuesta en el comentario y en el mensaje directo</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">gratis, solo tu tiempo</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">Rehacer una guía con <code>--refaz</code> hace una nueva solicitud a la IA y gasta el límite otra vez.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a dejar listo, antes de publicar, la guía gratis que prometes a quien comenta la palabra, junto con los textos para responder. Para eso, recibes todo lo que está en la lista de abajo. Todo queda en una sola carpeta y funciona en tu computadora, con Python 3 y Claude Code; para poner la página en línea, usas una cuenta de GitHub.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Creador de la guía</strong><span>lee tu fuente (una página de internet o un archivo de texto) y le pide a Claude una guía de 4 a 7 pasos solo con lo que hay en ella.</span></div></li>
+<li><div><strong>Página de la guía</strong><span>muestra los pasos, una precaución y botones para copiar; si hay un enlace al material completo, incluye un botón para abrirlo.</span></div></li>
+<li><div><strong>Respuestas listas (en portugués)</strong><span>trae tres textos para copiar: la respuesta al comentario, el mensaje directo con el enlace y el texto para la historia.</span></div></li>
+<li><div><strong>Lista de palabras</strong><span>guarda cada palabra ya creada, con el enlace, el tema, la fuente y la fecha.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Instrucciones para tu IA (en portugués)</strong><span>le enseña a Claude Code a verificar la fuente, generar la guía, revisar los pasos y pedir tu aprobación antes de publicar.</span></div></li>
+<li><div><strong>Ejemplo listo: AGENTE</strong><span>muestra una guía real de 6 pasos sobre el primer agente de IA (un programa que hace tareas) en la empresa.</span></div></li>
+<li><div><strong>Publicación automática</strong><span>pone las páginas en línea con GitHub Pages cuando envías la carpeta a GitHub, con Pages activado en tu repositorio.</span></div></li>
+<li><div><strong>Comparación de formas de envío (en portugués)</strong><span>compara responder a mano, usar una herramienta de pago o conectar el sistema oficial de Instagram; el kit no envía mensajes.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

@@ -24,6 +24,32 @@ git add -A && git commit -m "guia AGENTE" && git push   # la página se publica
 
 Página: `https://inematds.github.io/lead-comenta/paginas/<palavra>/` · ejemplo: [AGENTE](https://inematds.github.io/lead-comenta/paginas/agente/).
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Necesitas tener un plan de pago de Claude (Pro o superior): consulta el precio en el sitio oficial. El kit no usa clave de API y no cobra por guía; cada una gasta un poco del límite de tu plan. La página se mantiene en línea con GitHub Pages, gratis.
+
+- **🧠 IA:** Claude Code escribe la guía de 4 a 7 pasos a partir de tu fuente. Es una solicitud por guía y gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Python lee la fuente, arma la página, prepara las respuestas y guarda la lista de palabras. No gasta IA.
+- **🔌 Servicio externo:** Ninguna API de IA de pago por uso. GitHub Pages publica la página, gratis. El envío automático por mensaje directo no está activado.
+
+## Qué incluye el kit
+
+Este kit te ayuda a dejar listo, antes de publicar, la guía gratis que prometes a quien comenta la palabra, junto con los textos para responder. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Creador de la guía](lead.py)**: lee tu fuente (una página de internet o un archivo de texto) y le pide a Claude una guía de 4 a 7 pasos solo con lo que hay en ella.
+- **[Página de la guía](paginas/agente/index.html)**: muestra los pasos, una precaución y botones para copiar; si hay un enlace al material completo, incluye un botón para abrirlo.
+- **[Respuestas listas (en portugués)](paginas/agente/respostas.md)**: trae tres textos para copiar: la respuesta al comentario, el mensaje directo con el enlace y el texto para la historia.
+- **[Lista de palabras](palavras.json)**: guarda cada palabra ya creada, con el enlace, el tema, la fuente y la fecha.
+
+**Lo que viene incluido**
+
+- **[Instrucciones para tu IA (en portugués)](SKILL.md)**: le enseña a Claude Code a verificar la fuente, generar la guía, revisar los pasos y pedir tu aprobación antes de publicar.
+- **[Ejemplo listo: AGENTE](paginas/agente)**: muestra una guía real de 6 pasos sobre el primer agente de IA (un programa que hace tareas) en la empresa.
+- **[Publicación automática](.github/workflows/pages.yml)**: pone las páginas en línea con GitHub Pages cuando envías la carpeta a GitHub, con Pages activado en tu repositorio.
+- **[Comparación de formas de envío (en portugués)](DECISAO-DM.md)**: compara responder a mano, usar una herramienta de pago o conectar el sistema oficial de Instagram; el kit no envía mensajes.
+
 ## El proceso, de principio a fin
 
 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p` (suscripción)

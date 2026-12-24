@@ -24,6 +24,32 @@ git add -A && git commit -m "guia AGENTE" && git push   # a página vai ao ar
 
 Página: `https://inematds.github.io/lead-comenta/paginas/<palavra>/` · exemplo: [AGENTE](https://inematds.github.io/lead-comenta/paginas/agente/).
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você precisa ter um plano pago do Claude (Pro ou acima): confira o preço no site oficial. O kit não usa chave de API e não cobra por guia; cada um gasta um pouco do limite do seu plano. A página fica no ar pelo GitHub Pages, grátis.
+
+- **🧠 IA:** O Claude Code escreve o guia de 4 a 7 passos a partir da sua fonte. É um pedido por guia e gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O Python lê a fonte, monta a página, prepara as respostas e guarda a lista de palavras. Não gasta IA.
+- **🔌 Serviço externo:** Nenhuma API de IA paga por uso. O GitHub Pages publica a página, grátis. O envio automático no direct não está ligado.
+
+## O que vem no kit
+
+Este kit serve para deixar pronto, antes do post, o guia grátis que você promete a quem comenta a palavra, junto com os textos para responder. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Criador do guia](lead.py)**: lê a sua fonte (página na internet ou arquivo de texto) e pede ao Claude um guia de 4 a 7 passos só com o que está nela.
+- **[Página do guia](paginas/agente/index.html)**: mostra os passos, um cuidado e botões de copiar; se houver link do material completo, inclui um botão para ele.
+- **[Respostas prontas](paginas/agente/respostas.md)**: traz três textos para copiar: a resposta ao comentário, a mensagem direta com o link e o texto do story.
+- **[Lista de palavras](palavras.json)**: guarda cada palavra já criada, com o link, o tema, a fonte e a data.
+
+**O que vem junto**
+
+- **[Instruções para a sua IA](SKILL.md)**: ensina o Claude Code a conferir a fonte, gerar o guia, revisar os passos e pedir o seu OK antes de publicar.
+- **[Exemplo pronto: AGENTE](paginas/agente)**: mostra um guia real de 6 passos sobre o primeiro agente de IA (programa que faz tarefas) na empresa.
+- **[Publicação automática](.github/workflows/pages.yml)**: põe as páginas no ar pelo GitHub Pages quando você envia a pasta ao GitHub, com o Pages ativado no seu repositório.
+- **[Comparação de formas de envio](DECISAO-DM.md)**: compara responder à mão, usar ferramenta paga ou ligar o sistema oficial do Instagram; o kit não envia mensagens.
+
 ## O processo, do início ao fim
 
 🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p` (assinatura)

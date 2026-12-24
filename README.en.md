@@ -24,6 +24,32 @@ git add -A && git commit -m "guia AGENTE" && git push   # the page goes live
 
 Page: `https://inematds.github.io/lead-comenta/paginas/<palavra>/` · example: [AGENTE](https://inematds.github.io/lead-comenta/paginas/agente/).
 
+## How much it costs
+
+The guide and the kit are free. You need a paid Claude plan (Pro or higher): check the price on the official website. The kit doesn't use an API key and doesn't charge per guide; each one uses a little of your plan's limit. The page is hosted on GitHub Pages, for free.
+
+- **🧠 AI:** Claude Code writes the guide with 4 to 7 steps from your source. It's one request per guide and uses your plan's limit.
+- **⚙️ Software, no AI:** Python reads the source, builds the page, prepares the replies, and keeps the list of words. It doesn't use AI.
+- **🔌 External service:** No pay-per-use AI API. GitHub Pages publishes the page, for free. Automatic sending in the direct message isn't turned on.
+
+## What’s in the kit
+
+This kit helps you get the free guide you promise to anyone who comments the word ready before you post, along with the reply texts. Here’s what you get:
+
+**The main pieces**
+
+- **[Guide creator](lead.py)**: reads your source (a web page or a text file) and asks Claude for a guide with 4 to 7 steps using only what's in it.
+- **[Guide page](paginas/agente/index.html)**: shows the steps, one caution, and copy buttons; if there's a link to the full material, it includes a button for it.
+- **[Ready-made replies (in Portuguese)](paginas/agente/respostas.md)**: provides three texts to copy: the reply to the comment, the direct message with the link, and the story text.
+- **[Word list](palavras.json)**: keeps every word you've already created, with the link, topic, source, and date.
+
+**What's included**
+
+- **[Instructions for your AI (in Portuguese)](SKILL.md)**: teaches Claude Code to check the source, generate the guide, review the steps, and ask for your OK before publishing.
+- **[Ready-made example: AGENTE](paginas/agente)**: shows a real 6-step guide about a company's first AI agent (a program that carries out tasks).
+- **[Automatic publishing](.github/workflows/pages.yml)**: publishes the pages on GitHub Pages when you push the folder to GitHub, with Pages enabled in your repository.
+- **[Comparison of sending methods (in Portuguese)](DECISAO-DM.md)**: compares replying by hand, using a paid tool, or connecting Instagram's official system; the kit doesn't send messages.
+
 ## The process, from start to finish
 
 🧠 session with Nei · ⚙️ script · 🤖 `claude -p` (subscription)

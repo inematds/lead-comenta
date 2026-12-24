@@ -111,7 +111,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -152,7 +152,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>O lead-comenta cria a página do "guia grátis" que você promete quando diz no post "comenta PALAVRA que eu te mando". Serve para quem posta reel ou carrossel com esse convite e precisa ter o material pronto antes de publicar. Você dá a palavra, o tema e uma fonte (uma página na internet ou um arquivo de texto seu); ele escreve um guia curto de 4 a 7 passos só com o que está na fonte, publica a página no GitHub Pages (o serviço grátis do GitHub que deixa páginas no ar) e prepara os textos de resposta. Ele não manda mensagem sozinho: hoje você cola a resposta no direct à mão. Para usar, precisa de Python 3, do Claude Code e de uma conta no GitHub.</p>
 </div></section><section id="video" data-gv-secao hidden><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Vídeos</p><h2>Veja o projeto em vídeo</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -189,6 +189,53 @@
     <h3>E a mensagem automática no direct?</h3>
     <p>Ainda não existe. O lead-comenta não envia mensagem para ninguém: você (ou alguém da sua equipe) abre o direct de quem comentou e cola o texto pronto. As formas de automatizar o envio estão descritas no <a href="https://github.com/inematds/lead-comenta/blob/main/DECISAO-DM.md" target="_blank" rel="noopener">DECISAO-DM.md</a> e ainda não foram escolhidas.</p>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Você precisa ter um plano pago do Claude (Pro ou acima): confira o preço no site oficial. O kit não usa chave de API e não cobra por guia; cada um gasta um pouco do limite do seu plano. A página fica no ar pelo GitHub Pages, grátis.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O Claude Code escreve o guia de 4 a 7 passos a partir da sua fonte. É um pedido por guia e gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O Python lê a fonte, monta a página, prepara as respostas e guarda a lista de palavras. Não gasta IA.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>Nenhuma API de IA paga por uso. O GitHub Pages publica a página, grátis. O envio automático no direct não está ligado.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Escolher a palavra, o tema e a fonte</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Ler a página ou o arquivo de texto da fonte</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Escrever o guia só com o que está na fonte</td><td data-l="Quem faz">🧠 Claude Code</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o código não escolhe modelo; vale o padrão do seu Claude Code</td></tr>
+<tr><td data-l="Etapa">Montar a página e os textos de resposta</td><td data-l="Quem faz">⚙️ programa</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Conferir o guia e enviar a página ao GitHub</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Colar a resposta no comentário e no direct</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis, só o seu tempo</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">Refazer um guia com <code>--refaz</code> faz um novo pedido à IA e gasta o limite outra vez.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para deixar pronto, antes do post, o guia grátis que você promete a quem comenta a palavra, junto com os textos para responder. Para isso, você recebe tudo o que está na lista abaixo. Tudo fica numa pasta só e roda no seu computador, com Python 3 e Claude Code; para pôr a página no ar, você usa uma conta no GitHub.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Criador do guia</strong><span>lê a sua fonte (página na internet ou arquivo de texto) e pede ao Claude um guia de 4 a 7 passos só com o que está nela.</span></div></li>
+<li><div><strong>Página do guia</strong><span>mostra os passos, um cuidado e botões de copiar; se houver link do material completo, inclui um botão para ele.</span></div></li>
+<li><div><strong>Respostas prontas</strong><span>traz três textos para copiar: a resposta ao comentário, a mensagem direta com o link e o texto do story.</span></div></li>
+<li><div><strong>Lista de palavras</strong><span>guarda cada palavra já criada, com o link, o tema, a fonte e a data.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Instruções para a sua IA</strong><span>ensina o Claude Code a conferir a fonte, gerar o guia, revisar os passos e pedir o seu OK antes de publicar.</span></div></li>
+<li><div><strong>Exemplo pronto: AGENTE</strong><span>mostra um guia real de 6 passos sobre o primeiro agente de IA (programa que faz tarefas) na empresa.</span></div></li>
+<li><div><strong>Publicação automática</strong><span>põe as páginas no ar pelo GitHub Pages quando você envia a pasta ao GitHub, com o Pages ativado no seu repositório.</span></div></li>
+<li><div><strong>Comparação de formas de envio</strong><span>compara responder à mão, usar ferramenta paga ou ligar o sistema oficial do Instagram; o kit não envia mensagens.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

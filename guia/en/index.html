@@ -111,7 +111,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -152,7 +152,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">At a glance</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>lead-comenta creates the “free guide” page you promise when you write “comment WORD and I’ll send it” in a post. It’s for people who publish a Reel or carousel with that invitation and need the resource ready before posting. You provide the word, topic, and a source (a web page or your own text file). The tool writes a short guide with 4 to 7 steps using only what’s in the source, publishes the page on GitHub Pages (GitHub’s free service for hosting pages), and prepares the replies. It doesn’t send messages on its own: for now, you paste the reply into the direct message yourself. To use it, you need Python 3, Claude Code, and a GitHub account. Today the page and the replies come out in Portuguese.</p>
 </div></section><section id="video" data-gv-secao hidden><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Videos</p><h2>See the project on video</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -189,6 +189,53 @@
     <h3>What about automatic direct messages?</h3>
     <p>That feature isn’t available yet. lead-comenta doesn’t message anyone: you (or someone on your team) open the direct message from the person who commented and paste the ready-made text. The options for automating messages are described in <a href="https://github.com/inematds/lead-comenta/blob/main/DECISAO-DM.md" target="_blank" rel="noopener">DECISAO-DM.md</a> (in Portuguese) and haven’t been chosen yet.</p>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. You need a paid Claude plan (Pro or higher): check the price on the official website. The kit doesn't use an API key and doesn't charge per guide; each one uses a little of your plan's limit. The page is hosted on GitHub Pages, for free.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Claude Code writes the guide with 4 to 7 steps from your source. It's one request per guide and uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Python reads the source, builds the page, prepares the replies, and keeps the list of words. It doesn't use AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>No pay-per-use AI API. GitHub Pages publishes the page, for free. Automatic sending in the direct message isn't turned on.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Choose the word, topic, and source</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Read the source's web page or text file</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Write the guide using only what's in the source</td><td data-l="Who does it">🧠 Claude Code</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the code doesn't choose a model; your Claude Code default applies</td></tr>
+<tr><td data-l="Step">Build the page and the reply texts</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Review the guide and push the page to GitHub</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Paste the reply into the comment and the direct message</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free, just your time</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n">Redoing a guide with <code>--refaz</code> makes a new request to the AI and uses your plan's limit again.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you get the free guide you promise to anyone who comments the word ready before you post, along with the reply texts. You get everything in the list below. Everything lives in a single folder and runs on your computer, with Python 3 and Claude Code; to publish the page, you use a GitHub account.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Guide creator</strong><span>reads your source (a web page or a text file) and asks Claude for a guide with 4 to 7 steps using only what's in it.</span></div></li>
+<li><div><strong>Guide page</strong><span>shows the steps, one caution, and copy buttons; if there's a link to the full material, it includes a button for it.</span></div></li>
+<li><div><strong>Ready-made replies (in Portuguese)</strong><span>provides three texts to copy: the reply to the comment, the direct message with the link, and the story text.</span></div></li>
+<li><div><strong>Word list</strong><span>keeps every word you've already created, with the link, topic, source, and date.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>Instructions for your AI (in Portuguese)</strong><span>teaches Claude Code to check the source, generate the guide, review the steps, and ask for your OK before publishing.</span></div></li>
+<li><div><strong>Ready-made example: AGENTE</strong><span>shows a real 6-step guide about a company's first AI agent (a program that carries out tasks).</span></div></li>
+<li><div><strong>Automatic publishing</strong><span>publishes the pages on GitHub Pages when you push the folder to GitHub, with Pages enabled in your repository.</span></div></li>
+<li><div><strong>Comparison of sending methods (in Portuguese)</strong><span>compares replying by hand, using a paid tool, or connecting Instagram's official system; the kit doesn't send messages.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
